@@ -75,7 +75,7 @@ export type MatchParticipantChallenges = {
     knockEnemyIntoTeamAndKill: number,
     landSkillShotsEarlyGame: number,
     laneMinionsFirst10Minutes: number,
-    laningPhaseGoldExpAdvantage: number,
+    laningPhaseGoldExpAdvantage?: number,
     legendaryCount: number,
     legendaryItemUsed: number[],
     lostAnInhibitor: number,

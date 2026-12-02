@@ -7,10 +7,11 @@ import { PlayerStatsPage } from './pages/player-stats.page'
 import { MatchesPage } from './pages/matches.page'
 import { YearInOinkyPage } from './pages/year-in-oinky.page'
 import { ssgParams } from 'hono/ssg'
-import { spring2025Split } from '../data/2025spring/split'
-import { fall2025Split } from '../data/2025fall/split'
 import { oinky_players } from '../data/oinky-players'
 import { splits } from '../data/splits'
+import { seedDb } from './db/database'
+
+seedDb();
 
 const app = new Hono()
 

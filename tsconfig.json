@@ -7,6 +7,9 @@
     "esModuleInterop": true,
     "paths": {
         "@/*": ["./src/*"]
-    }
+    },
+    "types": [
+      "bun-types" // add Bun global
+    ]
   }
 }

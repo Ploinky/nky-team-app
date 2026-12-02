@@ -12,7 +12,6 @@ const winter2025Split = {
     matches: [
         {matchData: match1, timeline: match1Timeline, vs: fx},
         {matchData: match2, timeline: match2Timeline, vs: fx},
-        // {matchData: match1, timeline: match1Timeline, vs: gt_gaia},
     ],
     name: "winter2025"
 }

@@ -72,7 +72,8 @@ export function MatchDetailPage(c: Context<BlankEnv, "/matches/:matchId", BlankI
           {header: "DPM", fun: (p) => "" + p.damagePerMinute},
           {header: "GPM", fun: (p) => "" + p.goldPerMinute},
           {header: "Efficiency", fun: (p) => "" + p.efficiency},
-          {header: "VPM", fun: (p) => "" + p.visionScorePerMinute}
+          {header: "VPM", fun: (p) => "" + p.visionScorePerMinute},
+          {header: "Champ", fun: (p) => "" + p.champion}
         ]}
         values={oinky_players.map((p) => {
           if(!hasPlayer(match, p.puuid)) {

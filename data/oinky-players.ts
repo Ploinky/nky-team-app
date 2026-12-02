@@ -7,7 +7,9 @@ const oinky_players = [
     {name: "BuRg3RBit3R", puuid: "3g9FE5i_xlDFKw4Yw2r1LTI_nCUNAwGXTigbYqdmFDLwzS6bFgwBw84aHiviPa4G1QtjR0ToKHHYLw"},
     {name: "Apocalypto", puuid: "DeuNZWTvaEnlw99IR-WwLJwHRlvTY3rE2Siafmn5VAijrMbL6EYxfB8afMyuVvgwgftML4VC-dyQSw"},
     {name: "Goinky", puuid: "co2VTl-ev5zee4bsaf5rlspflS11kv1Eh7zqVpvFki5zilM8saOo0aQbLNnT6QCRPILuBrDPsVSCtg"},
-    {name: "Loehmi", puuid: "Ogfp8LcAygj4mTYt1E5DasMvQBEi4C3mL_huiQ70wsrfirBlpJhITfPT3oqG-lQdg-HaisUBtgTpuQ"}
+    {name: "Loehmi", puuid: "Ogfp8LcAygj4mTYt1E5DasMvQBEi4C3mL_huiQ70wsrfirBlpJhITfPT3oqG-lQdg-HaisUBtgTpuQ"},
+    {name: "6th Xero", puuid: "3zA8D9KtJarhxIPR58yPTjyRQpz1h6V8IXH4j7hcxHcyGsLprdOSdOBY_pXAiLBPKmAfYDkCe6hM0w"},
+    {name: "Daray", puuid: "CbU4ivygxfuxK_lv6X29b_PEej4mrTYo9-GfLzHJhT6Pjai7wWNabPsINOi_bHIkw5raLdovO_JCnQ"}
 ]
 
 export {oinky_players}

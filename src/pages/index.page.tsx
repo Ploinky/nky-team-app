@@ -7,9 +7,11 @@ import { Table } from "@/components/Table"
 import { Card } from "@/components/Card"
 import { css } from "hono/css"
 import { Match } from "../../global"
-import { spring2025Split } from "../../data/2025spring/split"
+import { spring2025Split } from "../../data/2024summer/split"
 import { fall2025Split } from "../../data/2025fall/split"
 import { winter2025Split } from "../../data/2025winter/split"
+import { PlayersService } from "@/services/players-service"
+import { MatchesService } from "@/services/matches-service"
 
 const cardGrid = css`
   display: grid;
@@ -25,6 +27,8 @@ export function IndexPage(c: Context) {
   const mostTurretsMatch = oinkyMatches.sort((a, b) => b.turretTakedowns - a.turretTakedowns).at(0);
 
   const allMatches =splits.flatMap(s => s.matches).sort((a, b) => b.matchData.info.gameStartTimestamp - a.matchData.info.gameEndTimestamp)
+  PlayersService.getAllPlayers().then(JSON.stringify).then(console.log);
+  MatchesService.getAllMatches().then(JSON.stringify).then(console.log);
 
   return c.html(
     <Layout>

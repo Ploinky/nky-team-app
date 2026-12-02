@@ -1,10 +1,10 @@
 {
   "name": "nky-team-api",
-  "devDependencies": {
-    "@types/bun": "latest"
-  },
   "scripts": {
     "dev": "bun run --hot src/index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
   },
   "dependencies": {
     "hono": "^4.11.1"

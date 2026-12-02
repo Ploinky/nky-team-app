@@ -56,6 +56,7 @@ export interface PlayerStats {
     tripleKills: number
     quadraKills: number
     pentaKills: number
+    champion: string
 }
 export function getPlayerStatsFromMatches(matches: Match[], playerId: PUUID, role?: string): PlayerStats {
     const pms = matches.flatMap(m => m.matchData.info.participants).filter(mp => mp.puuid === playerId && (!role || mp.teamPosition === role))
@@ -80,7 +81,8 @@ export function getPlayerStatsFromMatches(matches: Match[], playerId: PUUID, rol
         pentaKills: pms.map(pm => pm.pentaKills).reduce(collect, 0),
         name: pms[0].riotIdGameName,
         role: role ?? pms.at(0)?.teamPosition ?? '',
-        puuid: pms[0].puuid
+        puuid: pms[0].puuid,
+        champion: pms[0].championName
     }
     stats.kda = round((stats.totalKills + stats.totalAssists) / stats.totalDeaths)
     stats.efficiency = round(stats.totalDamageToChampions / stats.totalGold)
